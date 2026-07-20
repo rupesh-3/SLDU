@@ -1,0 +1,6 @@
+{
+  "name": "SCLDU Three-Phase Dynamic Load Balancer",
+  "description": "Real-time dynamic phase balancing at the sub-panel level with predictive orchestration, switching cost models, and a high-fidelity interactive simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
